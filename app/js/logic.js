@@ -1,5 +1,5 @@
 // Pure functions: no DOM, no storage. Everything here is unit tested.
-export const APP_VERSION = 5; // set by tools/export.py; must match sw.js
+export const APP_VERSION = 7; // set by tools/export.py; must match sw.js
 export const MEALS = ['breakfast', 'lunch', 'dinner'];
 export const BUDGET = 1000;
 export const PROTEIN = 120;
