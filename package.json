@@ -1,0 +1,13 @@
+{
+  "name": "trami-recipes",
+  "private": true,
+  "type": "module",
+  "description": "Offline lacto-vegetarian recipe app (PWA). No dependencies.",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node tools/check.mjs",
+    "icons": "node tools/make-icons.mjs",
+    "recipes": "python3 -B scripts/build.py && python3 -I tools/export.py",
+    "serve": "node tools/serve.mjs 8080"
+  }
+}

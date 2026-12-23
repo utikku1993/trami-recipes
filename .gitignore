@@ -1,0 +1,11 @@
+# Published: only the phone app, its tests and tools. Everything else stays on this computer.
+/*
+!/.github/
+!/.gitignore
+!/README.md
+!/package.json
+!/app/
+!/test/
+!/tools/
+.DS_Store
+node_modules/
